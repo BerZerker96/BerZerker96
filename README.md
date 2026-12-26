@@ -40,7 +40,7 @@ Every mod has head and position tracking, an in-headset settings panel, and work
 | 🐺 | [**The Witcher 2**](https://github.com/BerZerker96/Witcher2-VR) | Native · Synced | ✅ | – | [![Download](https://img.shields.io/github/v/release/BerZerker96/Witcher2-VR?include_prereleases&label=Download&color=e5484d&logo=github)](https://github.com/BerZerker96/Witcher2-VR/releases) |
 | 🎯 | [**Yakuza 0**](https://github.com/BerZerker96/Yakuza-0-VR) | Native | ✅ | – | [![Download](https://img.shields.io/github/v/release/BerZerker96/Yakuza-0-VR?include_prereleases&label=Download&color=e5484d&logo=github)](https://github.com/BerZerker96/Yakuza-0-VR/releases) |
 | 🐉 | [**Yakuza: Like a Dragon**](https://github.com/BerZerker96/Yakuza-Like-a-Dragon-VR) | Rebuild · Synced · AER | ✅ | – | [![Download](https://img.shields.io/github/v/release/BerZerker96/Yakuza-Like-a-Dragon-VR?include_prereleases&label=Download&color=e5484d&logo=github)](https://github.com/BerZerker96/Yakuza-Like-a-Dragon-VR/releases) |
-| 🚧 | [**Unfinished VR Mods**](https://github.com/BerZerker96/Unfinished-VR-Mods)<br>Batman: Arkham Knight, AC Unity | Work in progress | – | – | [![Download](https://img.shields.io/github/v/release/BerZerker96/Unfinished-VR-Mods?include_prereleases&label=Download&color=e5484d&logo=github)](https://github.com/BerZerker96/Unfinished-VR-Mods/releases) |
+
 
 <details>
 <summary><b>👁️ What do the 3D modes mean?</b></summary>
