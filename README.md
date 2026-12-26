@@ -1,12 +1,21 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="BerZerker: flat PC games, rebuilt for VR" width="100%">
+  <img src="assets/banner.svg" alt="BerZerker96: flat PC games, rebuilt for VR" width="100%">
 </p>
 
 <p align="center">
+  <a href="#-make-me-a-vr-mod"><b>📚 Make a VR mod</b></a> &nbsp;•&nbsp;
   <a href="#-vr-mods"><b>🥽 VR mods</b></a> &nbsp;•&nbsp;
   <a href="#%EF%B8%8F-apps-and-tools"><b>🛠️ Apps and tools</b></a> &nbsp;•&nbsp;
   <a href="#-quick-start"><b>🎮 Quick start</b></a>
 </p>
+
+<img src="assets/divider-guide.svg" alt="" width="100%">
+
+## 📚 Make Me a VR Mod
+
+| | Name | What it does | Get it |
+|:-:|:--|:--|:--|
+| 📚 | [**Make Me a VR Mod**](https://github.com/BerZerker96/Make-Me-a-VR-Mod) | The docs for my VR framework: give them to an AI to make a VR mod for your own game | [![Docs](https://img.shields.io/badge/Docs-open-9b4dff?logo=github)](https://github.com/BerZerker96/Make-Me-a-VR-Mod) |
 
 <img src="assets/divider-vr.svg" alt="" width="100%">
 
@@ -64,7 +73,6 @@ If a mod has more than one mode, you can switch in the VR panel.
 | 📤 | [**Super VRExport Addon**](https://github.com/BerZerker96/Super-VRExport-Addon) | ReShade addons that send full-resolution 3D straight to Osiris VR Viewer | [![Download](https://img.shields.io/github/v/release/BerZerker96/Super-VRExport-Addon?include_prereleases&label=Download&color=e5484d&logo=github)](https://github.com/BerZerker96/Super-VRExport-Addon/releases) |
 | 🎛️ | [**VR Head-Tracking GUI**](https://github.com/BerZerker96/VR-Head-Tracking-GUI) | Launcher and settings for VRCompanion: mouse, joystick or 6DOF output | [![Download](https://img.shields.io/github/v/release/BerZerker96/VR-Head-Tracking-GUI?include_prereleases&label=Download&color=e5484d&logo=github)](https://github.com/BerZerker96/VR-Head-Tracking-GUI/releases) |
 | ✨ | [**TAA Denoiser**](https://github.com/BerZerker96/TAA-Denoiser---Remove-Noise-and-Jitter) | ReShade shader that cleans up noise and jitter when TAA is forced off | [![View](https://img.shields.io/badge/View-repo-e5484d?logo=github)](https://github.com/BerZerker96/TAA-Denoiser---Remove-Noise-and-Jitter) |
-| 📚 | [**Make Me a VR Mod**](https://github.com/BerZerker96/Make-Me-a-VR-Mod) | The full guide to my VR framework: how a flat PC game becomes a VR game | [![View](https://img.shields.io/badge/View-repo-e5484d?logo=github)](https://github.com/BerZerker96/Make-Me-a-VR-Mod) |
 
 <img src="assets/divider-play.svg" alt="" width="100%">
 
